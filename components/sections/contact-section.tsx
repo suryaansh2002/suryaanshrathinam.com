@@ -1,8 +1,9 @@
 "use client"
 
 import { useEffect, useRef } from "react"
-import { Github, Linkedin, Mail, Code, Calendar } from "lucide-react"
+import { Github, Linkedin, Mail, Code, Calendar, Download } from "lucide-react"
 import { SectionLabel } from "@/components/ui/section-label"
+import { RESUME_FILENAME, RESUME_PATH } from "@/lib/site"
 
 const socialLinks = [
   { name: "GitHub", icon: Github, url: "https://github.com/suryaansh2002/" },
@@ -54,7 +55,7 @@ export function ContactSection() {
             ML products. Not actively looking, but always up for an interesting conversation.
           </p>
 
-          <div className="reveal mb-3">
+          <div className="reveal mb-3 flex flex-col sm:flex-row items-center justify-center gap-3">
             <button
               onClick={handleScheduleMeeting}
               className="btn-primary inline-flex items-center"
@@ -62,6 +63,14 @@ export function ContactSection() {
               <Calendar className="w-4 h-4 mr-2" />
               Schedule a meeting
             </button>
+            <a
+              href={RESUME_PATH}
+              download={RESUME_FILENAME}
+              className="btn-secondary inline-flex items-center"
+            >
+              <Download className="w-4 h-4 mr-2" />
+              Download Resume
+            </a>
           </div>
           <p className="text-xs text-[hsl(var(--color-text-tertiary))] reveal mb-10">
             30-minute call — happy to chat about anything AI, engineering, or otherwise.

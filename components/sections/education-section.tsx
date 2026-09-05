@@ -12,7 +12,7 @@ const education = [
     institution: "National University of Singapore",
     degree: "Masters of Computing: Artificial Intelligence Specialisation",
     duration: "Aug 2024 – Dec 2025",
-    gpa: "4.45 / 5",
+    gpa: "4.63 / 5",
     logo: nus,
     description: (
       <p>
@@ -53,7 +53,7 @@ const education = [
     institution: "Manipal Institute of Technology",
     degree: "Bachelor's of Technology: Computer Science",
     duration: "Sep 2020 – Jul 2024",
-    gpa: "9.30 / 10",
+    gpa: "9.47 / 10",
     logo: manipal,
     description: (
       <p>

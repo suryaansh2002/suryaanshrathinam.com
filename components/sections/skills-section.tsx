@@ -126,7 +126,7 @@ export function SkillsSection() {
           <SectionLabel number="04" label="Skills" align="center" className="mb-4" />
           <h2 className="text-section-title">Skills</h2>
           <p className="text-base text-[hsl(var(--color-text-secondary))] max-w-2xl mx-auto mt-3">
-            What I&rsquo;ve actually shipped with.
+            What I&apos;ve actually shipped with.
           </p>
         </div>
 

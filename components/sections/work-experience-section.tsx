@@ -18,6 +18,8 @@ interface WorkEntry {
   logo: StaticImageData | string
   website: string
   role: string
+  /** e.g. "Part-time" — shown next to the role, LinkedIn-style. */
+  employmentType?: string
   description: string
   technologies: string[]
   highlights: string[]
@@ -30,9 +32,13 @@ const workExperience: WorkEntry[] = [
     logo: stengg,
     website: "https://www.stengg.com/",
     role: "Senior AI Engineer",
-    description: "Senior AI Engineer in the Research & Development division.",
-    technologies: ["AI/ML", "Python", "R&D"],
-    highlights: [],
+    description:
+      "Senior AI Engineer in the Research & Development division, working on AI safety guardrails and generative UI for production AI systems.",
+    technologies: ["AI Safety", "Guardrails", "Generative UI", "LLMs", "Python"],
+    highlights: [
+      "Working on securing AI guardrails to ensure safe, reliable behavior of production AI systems.",
+      "Building generative UI capabilities, enabling AI systems to dynamically generate user-facing interfaces.",
+    ],
   },
   {
     company: "ThoutAI",
@@ -58,9 +64,13 @@ const workExperience: WorkEntry[] = [
     ],
     highlights: [
       "Led the backend and AI team building a Meeting Intelligence Platform.",
+      // [[METRIC NEEDED: size of the backend/AI team led]]
       "Architected backend services for real-time meeting capture, transcription, and intelligence.",
+      // [[METRIC NEEDED: meetings or hours of audio processed, and/or end-to-end transcription latency]]
       "Built AI Agents for action extraction, summarization, and downstream workflow automation.",
+      // [[METRIC NEEDED: action-item extraction accuracy, or time saved per meeting]]
       "Developed the frontend interface that surfaced agent outputs to users.",
+      // [[METRIC NEEDED: active users / customer adoption]]
     ],
   },
   {
@@ -84,8 +94,11 @@ const workExperience: WorkEntry[] = [
     ],
     highlights: [
       "Engineered a diarization and transcription pipeline to process large volumes of customer service calls.",
+      // [[METRIC NEEDED: call volume processed (calls or audio hours per day) and pipeline throughput]]
       "Improved Whisper model accuracy through fine-tuning on a labeled dataset of call audio and transcripts.",
+      // [[METRIC NEEDED: word error rate before vs. after fine-tuning; size of the labeled dataset]]
       "Created a natural language to SQL query interface that enabled users to interact with databases via plain English.",
+      // [[METRIC NEEDED: NL-to-SQL query accuracy / execution success rate, or number of internal users]]
       "Built end-to-end pipeline to parse schema, generate SQL queries from prompts, execute queries, and return formatted results.",
       "Deployed tools with containerized microservices and interactive front-ends for internal teams.",
     ],
@@ -96,6 +109,7 @@ const workExperience: WorkEntry[] = [
     logo: aidf,
     website: "https://www.aidf.nus.edu.sg/",
     role: "Full Stack Developer",
+    employmentType: "Part-time",
     description:
       "Led the end-to-end development of 'Caesers', a credit risk assessment report platform, and engineered a 'Credit Research Tool' powered by OpenAI's LLM. Built robust Django-based RESTful APIs, a dynamic Next.js front-end, and integrated secure authentication, real-time data visualisations, and automated report generation pipelines.",
     technologies: [
@@ -112,11 +126,15 @@ const workExperience: WorkEntry[] = [
     ],
     highlights: [
       "Architected and launched 'Caesers', automating credit risk report generation and cutting manual processing time.",
+      // [[METRIC NEEDED: manual processing time saved per report (hours or %)]]
       "Developed a 'Credit Research Tool' leveraging GPT-4 for on-demand financial insights, reducing analyst workload.",
+      // [[METRIC NEEDED: analyst workload reduction (% or hours per week)]]
       "Designed and implemented secure, scalable REST APIs with Django.",
       "Built interactive dashboards in Next.js with Recharts & AntD, enabling stakeholders to visualise key risk metrics in real time.",
       "Integrated CI/CD pipelines using GitLab, Docker, and AWS Lambda for zero-downtime deployments.",
+      // [[METRIC NEEDED: deployment frequency or deploy-time reduction]]
       "Collaborated with data scientists to embed ML risk models, boosting prediction accuracy.",
+      // [[METRIC NEEDED: prediction accuracy before vs. after embedding the ML risk models]]
     ],
   },
   {
@@ -232,7 +250,14 @@ export function WorkExperienceSection() {
                           <ExternalLink className="w-4 h-4" />
                         </button>
                       </div>
-                      <p className="text-sm text-[hsl(var(--color-text-secondary))]">{work.role}</p>
+                      <p className="text-sm text-[hsl(var(--color-text-secondary))]">
+                        {work.role}
+                        {work.employmentType && (
+                          <span className="text-[hsl(var(--color-text-tertiary))]">
+                            {" "}· {work.employmentType}
+                          </span>
+                        )}
+                      </p>
                     </div>
                     <div className="flex items-center gap-1.5 text-xs font-mono text-[hsl(var(--color-text-tertiary))]">
                       <Calendar className="w-3.5 h-3.5" />

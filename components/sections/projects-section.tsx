@@ -32,12 +32,12 @@ const projects = [
     tags: ["ML Pipeline", "Chrome Extension", "FastAPI", "Whisper", "Mistral-7B"],
   },
   {
-    title: "Distributed Maze Game",
+    title: "Distributed Maze Runner",
     date: "October 2024",
     description:
       "Implemented multi-threaded server logic with dynamic server swapping for continuous operation, handling player crashes and asynchronous movements. Used TCP/Java RMI for reliable messaging and constructed a tracker-based player registry to enhance peer discovery and reduce system load, demonstrating fault-tolerance in gaming.",
     github: "https://github.com/suryaansh2002/cs5223-A1",
-    tags: ["Distributed Systems", "Java", "TCP", "RMI", "Multi-threading"],
+    tags: ["Distributed Systems", "Java", "RMI", "TCP", "Fault Tolerance", "Multi-threading"],
   },
   {
     title: "IRCTC Tatkal Booking",

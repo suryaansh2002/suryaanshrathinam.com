@@ -3,6 +3,100 @@
 @tailwind utilities;
 
 @layer base {
+  /* Design tokens — editorial / warm palette (v2). HSL triplets; consumed as
+     hsl(var(--token)) by tailwind.config.ts and the component classes below.
+     The site is dark-only, so :root and .dark carry the same values. */
+  :root {
+    /* Editorial / warm direction (v2)
+       HSL values map to the hex codes documented in Updates.md PART 3.1 */
+    --color-bg-base: 32 28% 6%;           /* #14100B */
+    --color-bg-elevated: 33 25% 9%;       /* #1C1812 */
+    --color-bg-subtle: 35 31% 7%;         /* #18130D */
+
+    --color-text-primary: 44 47% 90%;     /* #F0E9D8 */
+    --color-text-secondary: 36 22% 64%;   /* #B5A88F */
+    --color-text-tertiary: 36 13% 38%;    /* #6E6555 */
+
+    --color-accent: 26 56% 62%;           /* #D49A6A */
+    --color-accent-hover: 27 67% 71%;     /* #E5B084 */
+    --color-accent-muted: 27 35% 41%;     /* #8B6644 */
+    --color-accent-glow: 212 154 106;     /* rgba(212,154,106,a) — used with hsl alt below */
+
+    --color-border-subtle: 33 28% 13%;    /* #2D2519 */
+    --color-border-medium: 30 24% 22%;    /* #45382A */
+
+    --color-success: 149 27% 61%;
+    --color-error: 0 41% 64%;
+
+    /* Map shadcn/Tailwind semantic tokens onto the new palette */
+    --background: var(--color-bg-base);
+    --foreground: var(--color-text-primary);
+    --card: var(--color-bg-elevated);
+    --card-foreground: var(--color-text-primary);
+    --popover: var(--color-bg-elevated);
+    --popover-foreground: var(--color-text-primary);
+    --primary: var(--color-accent);
+    --primary-foreground: var(--color-bg-base);
+    --secondary: var(--color-bg-elevated);
+    --secondary-foreground: var(--color-text-primary);
+    --muted: var(--color-bg-subtle);
+    --muted-foreground: var(--color-text-secondary);
+    --accent: var(--color-accent);
+    --accent-foreground: var(--color-bg-base);
+    --destructive: var(--color-error);
+    --destructive-foreground: var(--color-text-primary);
+    --border: var(--color-border-subtle);
+    --input: var(--color-border-subtle);
+    --ring: var(--color-accent);
+    --radius: 0.5rem;
+
+    --sidebar-background: var(--color-bg-elevated);
+    --sidebar-foreground: var(--color-text-primary);
+    --sidebar-primary: var(--color-accent);
+    --sidebar-primary-foreground: var(--color-bg-base);
+    --sidebar-accent: var(--color-bg-subtle);
+    --sidebar-accent-foreground: var(--color-text-primary);
+    --sidebar-border: var(--color-border-subtle);
+    --sidebar-ring: var(--color-accent);
+  }
+
+  .dark {
+    --color-bg-base: 32 28% 6%;
+    --color-bg-elevated: 33 25% 9%;
+    --color-bg-subtle: 35 31% 7%;
+
+    --color-text-primary: 44 47% 90%;
+    --color-text-secondary: 36 22% 64%;
+    --color-text-tertiary: 36 13% 38%;
+
+    --color-accent: 26 56% 62%;
+    --color-accent-hover: 27 67% 71%;
+    --color-accent-muted: 27 35% 41%;
+
+    --color-border-subtle: 33 28% 13%;
+    --color-border-medium: 30 24% 22%;
+
+    --background: var(--color-bg-base);
+    --foreground: var(--color-text-primary);
+    --card: var(--color-bg-elevated);
+    --card-foreground: var(--color-text-primary);
+    --popover: var(--color-bg-elevated);
+    --popover-foreground: var(--color-text-primary);
+    --primary: var(--color-accent);
+    --primary-foreground: var(--color-bg-base);
+    --secondary: var(--color-bg-elevated);
+    --secondary-foreground: var(--color-text-primary);
+    --muted: var(--color-bg-subtle);
+    --muted-foreground: var(--color-text-secondary);
+    --accent: var(--color-accent);
+    --accent-foreground: var(--color-bg-base);
+    --destructive: var(--color-error);
+    --destructive-foreground: var(--color-text-primary);
+    --border: var(--color-border-subtle);
+    --input: var(--color-border-subtle);
+    --ring: var(--color-accent);
+  }
+
   * {
     @apply border-border;
   }

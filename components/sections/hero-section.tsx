@@ -1,24 +1,11 @@
 "use client"
 
-import { useState, useEffect } from "react"
 import Image from "next/image"
 import { Download, Calendar, Info, Github, Linkedin, Mail, Code } from "lucide-react"
 import profile from "@/assets/profile.jpg"
+import { RESUME_FILENAME, RESUME_PATH } from "@/lib/site"
 
 export function HeroSection() {
-  const [mounted, setMounted] = useState(false)
-
-  useEffect(() => {
-    setMounted(true)
-  }, [])
-
-  const handleDownloadResume = () => {
-    const link = document.createElement("a")
-    link.href = "/SuryaanshRathinam_Resume.pdf"
-    link.download = "SuryaanshRathinam_Resume.pdf"
-    link.click()
-  }
-
   const handleGetInTouch = () => {
     window.open("https://calendly.com/suryaansh2002/connect-with-suryaansh", "_blank")
   }
@@ -26,8 +13,6 @@ export function HeroSection() {
   const scrollToAbout = () => {
     document.querySelector("#about")?.scrollIntoView({ behavior: "smooth" })
   }
-
-  if (!mounted) return null
 
   const socialIconClass =
     "text-[hsl(var(--color-text-secondary))] hover:text-accent hover:-translate-y-0.5 transition-all duration-200"
@@ -55,7 +40,7 @@ export function HeroSection() {
               </div>
               <p className="hero-line hero-line-4 text-base sm:text-lg text-[hsl(var(--color-text-secondary))] max-w-2xl leading-relaxed">
                 I turn research into real products — from fine-tuning ML models to deploying the
-                full-stack systems that put them in users&rsquo; hands. Currently a Senior AI
+                full-stack systems that put them in users&apos; hands. Currently a Senior AI
                 Engineer at{" "}
                 <a
                   href="https://www.stengg.com/"
@@ -71,10 +56,14 @@ export function HeroSection() {
 
             {/* CTA Buttons */}
             <div className="hero-cta flex flex-col sm:flex-row gap-3 justify-center lg:justify-start">
-              <button onClick={handleDownloadResume} className="btn-primary inline-flex items-center justify-center">
+              <a
+                href={RESUME_PATH}
+                download={RESUME_FILENAME}
+                className="btn-primary inline-flex items-center justify-center"
+              >
                 <Download className="w-4 h-4 mr-2" />
                 Download Resume
-              </button>
+              </a>
               <button onClick={handleGetInTouch} className="btn-secondary inline-flex items-center justify-center">
                 <Calendar className="w-4 h-4 mr-2" />
                 Get In Touch

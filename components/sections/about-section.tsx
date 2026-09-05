@@ -6,6 +6,11 @@ import { CountUp } from "@/components/ui/count-up"
 import { SectionLabel } from "@/components/ui/section-label"
 import about from "@/assets/about.png"
 
+// Total professional experience, counted from the first full-time role
+// (Moneyflo, Mar 2023) to today and including the part-time roles held during
+// the NUS Masters: roughly 3.4 years as of Sep 2026. Bump to 4 in early 2027.
+const YEARS_EXPERIENCE = 3
+
 export function AboutSection() {
   const sectionRef = useRef<HTMLElement>(null)
 
@@ -61,7 +66,7 @@ export function AboutSection() {
               agentic systems.
             </p>
             <p>
-              Now I&rsquo;m at{" "}
+              Now I&apos;m at{" "}
               <a
                 href="https://www.stengg.com/"
                 target="_blank"
@@ -70,9 +75,9 @@ export function AboutSection() {
               >
                 ST Engineering
               </a>
-              &rsquo;s R&amp;D division as a Senior AI Engineer. The work I&rsquo;m drawn to lives
+              &apos;s R&amp;D division as a Senior AI Engineer. The work I&apos;m drawn to lives
               at the intersection of AI research, real-time systems, and product engineering — which
-              is where I&rsquo;ve been heading the whole time.
+              is where I&apos;ve been heading the whole time.
             </p>
           </div>
         </div>
@@ -85,7 +90,7 @@ export function AboutSection() {
               style={{ animationDelay: "0ms" }}
             >
               <div className="font-display text-5xl sm:text-6xl text-accent mb-3 leading-none">
-                <CountUp end={2} suffix="+" />
+                <CountUp end={YEARS_EXPERIENCE} suffix="+" />
               </div>
               <div className="font-mono uppercase tracking-[0.2em] text-xs text-[hsl(var(--color-text-tertiary))]">
                 Years Experience

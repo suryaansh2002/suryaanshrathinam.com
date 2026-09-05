@@ -122,6 +122,11 @@ const personJsonLd = {
     name: "ST Engineering",
     url: "https://www.stengg.com/",
   },
+  affiliation: {
+    "@type": "Organization",
+    name: "ST Engineering",
+    url: "https://www.stengg.com/",
+  },
   address: {
     "@type": "PostalAddress",
     addressLocality: "Singapore",
