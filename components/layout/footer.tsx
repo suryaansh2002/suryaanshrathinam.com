@@ -1,31 +1,14 @@
-"use client"
+import { site } from "@/content/profile"
 
 export function Footer() {
-  const year = new Date().getFullYear()
-
   return (
-    <footer className="border-t border-[hsl(var(--color-border-subtle))]">
-      <div className="container-custom pt-8 pb-10 px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-muted-foreground">
-          <p>&copy; {year} Suryaansh Rathinam</p>
-          <nav className="flex items-center gap-6 font-mono uppercase tracking-[0.12em] text-xs">
-            <a
-              href="https://github.com/suryaansh2002"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-accent transition-colors"
-            >
-              github
-            </a>
-            <a
-              href="https://www.linkedin.com/in/suryaanshrathinam/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-accent transition-colors"
-            >
-              linkedin
-            </a>
-          </nav>
+    <footer className="border-t border-border px-4 sm:px-6 lg:px-8">
+      <div className="container-custom flex flex-col items-center justify-between gap-4 py-8 text-sm text-cream-muted sm:flex-row">
+        <p>&copy; {new Date().getFullYear()} {site.name}, Singapore</p>
+        <div className="flex gap-6 font-mono text-xs">
+          <a href={site.github} className="hover:text-accent">GitHub</a>
+          <a href={site.linkedin} className="hover:text-accent">LinkedIn</a>
+          <a href={`mailto:${site.email}`} className="hover:text-accent">Email</a>
         </div>
       </div>
     </footer>

@@ -1,14 +1,13 @@
 import type { MetadataRoute } from "next"
-
-const siteUrl = "https://www.suryaanshrathinam.com"
+import { site } from "@/content/profile"
+import { projects } from "@/content/projects"
+import { posts } from "@/content/writing"
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
-    {
-      url: siteUrl,
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 1.0,
-    },
+    { url: site.url, priority: 1 },
+    { url: `${site.url}/writing` },
+    ...projects.map((p) => ({ url: `${site.url}/projects/${p.slug}` })),
+    ...posts.map((p) => ({ url: `${site.url}/writing/${p.slug}`, lastModified: p.date })),
   ]
 }
