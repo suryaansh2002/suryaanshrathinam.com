@@ -157,11 +157,6 @@ export const projects: Project[] = [
 
 export const earlierProjects = [
   {
-    name: "AI Task Manager",
-    line: "Manage tasks by REST, by chatting with an agent, or from any MCP client.",
-    url: "https://github.com/suryaansh2002/ai-task-manager",
-  },
-  {
     name: "Gmail RAG",
     line: "Ask questions of your own inbox, with a local model.",
     url: "https://github.com/suryaansh2002/gmail-rag",
