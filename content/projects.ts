@@ -173,12 +173,12 @@ export const earlierProjects = [
   },
   {
     name: "Realtime meeting summarizer",
-    line: "Chrome extension that transcribes and summarises a live meeting.",
+    line: "Chrome extension that transcribes and summarises a live meeting. Team project.",
     url: "https://github.com/suryaansh2002/realtime-meeting-summarizer",
   },
   {
     name: "Distributed maze game",
-    line: "Multiplayer Java game that keeps going when its server crashes.",
+    line: "Multiplayer Java game that keeps going when its server crashes. Team project.",
     url: "https://github.com/suryaansh2002/distributed-maze-game",
   },
 ]

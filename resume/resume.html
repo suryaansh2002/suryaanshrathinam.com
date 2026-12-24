@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Suryaansh Rathinam, Resume</title>
+<meta name="author" content="Suryaansh Rathinam">
+<style>
+  @page { size: Letter; margin: 0.55in 0.62in; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font: 9.4pt/1.42 Arial, sans-serif; color: #1c1c1c; }
+  a { color: inherit; text-decoration: none; }
+  header { text-align: center; margin-bottom: 9pt; }
+  h1 { font-size: 21pt; line-height: 1.15; font-weight: 700; letter-spacing: .01em; }
+  .tagline { font-size: 11pt; color: #9a5526; font-weight: 500; margin: 2pt 0 3pt; }
+  .contact { color: #444; font-size: 9pt; }
+  .contact a { text-decoration: underline; text-underline-offset: 2px; text-decoration-color: #bbb; }
+  h2 { font-size: 10pt; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; border-bottom: .8pt solid #1c1c1c; padding-bottom: 2pt; margin: 12pt 0 6pt; break-after: avoid; }
+  .item { margin-bottom: 8pt; break-inside: avoid; }
+  .head { display: flex; justify-content: space-between; gap: 12pt; align-items: baseline; }
+  h3 { font-size: 10.2pt; font-weight: 600; }
+  h3 span { color: #9a5526; }
+  .when { color: #555; font-size: 9pt; white-space: nowrap; }
+  ul { padding-left: 13pt; margin-top: 1.5pt; }
+  li { margin-bottom: 1.5pt; }
+  .stack { color: #555; font-size: 8.7pt; margin-top: 1pt; }
+  .skills p { margin-bottom: 1.5pt; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Suryaansh Rathinam</h1>
+  <p class="tagline">Senior AI Engineer: agents and LLM infrastructure</p>
+  <p class="contact"><a href="mailto:suryaansh2002@gmail.com">suryaansh2002@gmail.com</a> | +65 8278 2863 | Singapore | <a href="https://www.suryaanshrathinam.com">suryaanshrathinam.com</a> | <a href="https://www.linkedin.com/in/suryaanshrathinam/">LinkedIn</a> | <a href="https://github.com/suryaansh2002">GitHub</a></p>
+</header>
+
+<section>
+  <h2>Summary</h2>
+  <p>Senior AI Engineer in ST Engineering's R&amp;D division, working on guardrails, generative UI and model serving. Previously built meeting intelligence, speech, natural-language-to-SQL and credit research systems. Masters in AI from NUS and three peer-reviewed publications.</p>
+</section>
+
+<section class="skills">
+  <h2>Skills</h2>
+  <p><b>AI and LLM systems:</b> Agents, MCP, RAG, guardrails, evals, LoRA fine-tuning, Pydantic AI, LangChain, Whisper, PyTorch, Transformers</p>
+  <p><b>Backend and data:</b> FastAPI, Django, Node.js, NestJS, GraphQL, PostgreSQL, MongoDB, Redis, Pinecone</p>
+  <p><b>Cloud and delivery:</b> AWS (Lambda, S3, EC2, RDS), Docker, GitLab CI/CD, Pytest, Selenium</p>
+  <p><b>Languages and frontend:</b> Python, TypeScript, JavaScript, Java, React, Next.js, Tailwind CSS</p>
+</section>
+
+<section>
+  <h2>Experience</h2>
+  <div class="item">
+    <div class="head"><h3>Senior AI Engineer, R&amp;D | <span>ST Engineering</span></h3><p class="when">May 2026 – Present | Singapore</p></div>
+    <ul>
+      <li>Work on guardrails that keep production AI systems safe and predictable, and on the evaluation behind them.</li>
+      <li>Build generative UI capabilities that let an AI system create the interface a task needs.</li>
+      <li>Contribute to the platform that serves models to the teams building on them.</li>
+    </ul>
+  </div>
+  <div class="item">
+    <div class="head"><h3>AI Engineer | <span>ThoutAI</span></h3><p class="when">Aug 2025 – Apr 2026 | Singapore</p></div>
+    <ul>
+      <li>Built a meeting intelligence platform that turns conversations into follow-up work.</li>
+      <li>Designed the backend services that capture, transcribe and analyse meetings in real time.</li>
+      <li>Built AI agents that extract action items, write summaries and start the workflows that follow.</li>
+      <li>Developed the frontend where people read and act on what the agents produce.</li>
+    </ul>
+    <p class="stack">Python · FastAPI · Node.js · TypeScript · PostgreSQL · Redis · LangChain · OpenAI · WebSockets · AWS · Docker</p>
+  </div>
+  <div class="item">
+    <div class="head"><h3>AI Developer | <span>Datalens AI</span></h3><p class="when">May 2025 – Jul 2025 | Remote</p></div>
+    <ul>
+      <li>Built a pipeline that separates speakers and transcribes large volumes of customer service calls with Whisper.</li>
+      <li>Improved Whisper's accuracy by fine-tuning it on labelled call audio and transcripts.</li>
+      <li>Built a natural-language-to-SQL tool end to end: read the schema, generate the query, run it, format the result.</li>
+      <li>Deployed the tools as containerised services with interactive frontends for internal teams.</li>
+    </ul>
+    <p class="stack">Whisper · Python · PyTorch · Hugging Face Transformers · Streamlit · FastAPI · PostgreSQL · SQLAlchemy · OpenAI</p>
+  </div>
+  <div class="item">
+    <div class="head"><h3>Full Stack Developer (part-time) | <span>Asian Institute of Digital Finance, NUS</span></h3><p class="when">Oct 2024 – Jun 2025 | Singapore</p></div>
+    <ul>
+      <li>Designed and launched Caesers, a platform that generates credit risk assessment reports and cuts manual processing.</li>
+      <li>Built a GPT-4 credit research tool that answers analysts' questions on demand.</li>
+      <li>Built secure REST APIs in Django and interactive dashboards in Next.js.</li>
+      <li>Set up CI/CD with GitLab, Docker and AWS Lambda for zero-downtime deployments.</li>
+    </ul>
+    <p class="stack">Next.js · Django · OpenAI GPT-4 · GraphQL · PostgreSQL · Docker · AWS (Lambda, S3, RDS) · GitLab CI/CD</p>
+  </div>
+  <div class="item">
+    <div class="head"><h3>Full Stack Developer | <span>Moneyflo</span></h3><p class="when">Mar 2023 – Jul 2024 | Remote</p></div>
+    <ul>
+      <li>Added a GPT-4o assistant to the client dashboard, increasing time spent in the product by 25%.</li>
+      <li>Built REST APIs with NestJS and FastAPI, and used AWS S3, Lambda and EC2 to store and process client data.</li>
+    </ul>
+    <p class="stack">Next.js · FastAPI · NestJS · TypeORM · PostgreSQL · AWS · OpenAI</p>
+  </div>
+  <div class="item">
+    <div class="head"><h3>Research Intern | <span>IIT Kharagpur, Medical Imaging &amp; Theragnostic Lab</span></h3><p class="when">Jun 2023 – Aug 2023 | Kharagpur, India</p></div>
+    <ul><li>Fine-tuned a pre-trained U-Net on 300 ultrasound images to segment and classify kidney regions.</li></ul>
+  </div>
+  <div class="item">
+    <div class="head"><h3>QA Automation Engineering Intern | <span>Ridecell</span></h3><p class="when">May 2022 – Aug 2022 | Remote</p></div>
+    <ul><li>Tested and debugged API endpoints and mobile apps with Python, Selenium and Appium; managed test cases in TestRail.</li></ul>
+  </div>
+</section>
+
+<section>
+  <h2>Projects</h2>
+  <div class="item">
+    <div class="head"><h3><a href="https://github.com/suryaansh2002/regex-llama-1b">regex-llama-1b</a></h3><p class="when">May 2026</p></div>
+    <ul><li>Fine-tuned a 1B model on a laptop to turn English into regular expressions. It passed 50.2% of 566 test cases, against 33.9% for GPT-OSS-120B. The comparison covers the training distribution only.</li></ul>
+    <p class="stack">Llama 3.2 · LoRA · MLX · Python</p>
+  </div>
+  <div class="item">
+    <div class="head"><h3><a href="https://github.com/suryaansh2002/ryde-resolve">RydeResolve</a> | <span>Tencent Cloud hackathon, team of two</span></h3><p class="when">Oct 2026</p></div>
+    <ul><li>Settles ride-hailing disputes with AI advocates for each side and an AI judge, inside deterministic rules that send risky cases to a person. All 22 labelled synthetic test cases matched the expected outcome.</li></ul>
+    <p class="stack">Pydantic AI · FastAPI · PostgreSQL · React</p>
+  </div>
+  <div class="item">
+    <div class="head"><h3><a href="https://github.com/suryaansh2002/ai-news-digest">AI Digest</a></h3><p class="when">2026</p></div>
+    <ul><li>Reads 32 AI news sources a day, ranks each item with an LLM and delivers the best to Telegram. Runs on free tiers, with automatic fallback across three model providers.</li></ul>
+    <p class="stack">FastAPI · MongoDB · Telegram</p>
+  </div>
+  <div class="item">
+    <div class="head"><h3><a href="https://github.com/suryaansh2002/gmail-rag">Gmail RAG</a></h3><p class="when">Apr 2025</p></div>
+    <ul><li>Answers natural-language questions about your own Gmail, with OAuth login, Pinecone retrieval and a local model.</li></ul>
+    <p class="stack">Next.js · FastAPI · Pinecone · Ollama</p>
+  </div>
+</section>
+
+<section>
+  <h2>Publications</h2>
+  <ul>
+    <li><a href="https://ieeexplore.ieee.org/document/10323331">Exploring IoT-Blockchain Integration in Agriculture: An Experimental Study.</a> IEEE Access, 2023.</li>
+    <li><a href="https://iopscience.iop.org/article/10.1088/1742-6596/2571/1/012022">Survey of the use of AI models and techniques in the analysis and prediction of neuro-degenerative diseases.</a> AICECS 2023; Journal of Physics: Conference Series, vol. 2571.</li>
+    <li><a href="https://link.springer.com/chapter/10.1007/978-981-99-2264-2_19">Analysis and Comparison of Different Frontend Frameworks.</a> ATIS 2022; Springer CCIS, vol. 1804.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <div class="item">
+    <div class="head"><h3>Master of Computing, Artificial Intelligence | <span>National University of Singapore</span></h3><p class="when">Aug 2024 – Dec 2025</p></div>
+    <ul><li>GPA 4.63 / 5.0. Teaching assistant for Cloud Computing (CS5224) and Software Engineering (CS3219).</li></ul>
+  </div>
+  <div class="item">
+    <div class="head"><h3>B.Tech, Computer Science Engineering | <span>Manipal Institute of Technology</span></h3><p class="when">Sep 2020 – Jul 2024</p></div>
+    <ul><li>GPA 9.47 / 10.0.</li></ul>
+  </div>
+</section>
+</body>
+</html>
